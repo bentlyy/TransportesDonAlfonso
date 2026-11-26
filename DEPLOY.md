@@ -63,7 +63,7 @@ servidor.
 - `GA_ID` está vacío: Google Analytics no se carga. Si se configura, debe
   respetar el consentimiento de cookies.
 - Los datos de contacto visibles y del JSON-LD son:
-  `+56 2 2929 6883`, `+56 9 8744 3471`, `+56 9 9076 2211`,
+  `+56 2 2929 6883`, `+56 9 8744 3471`, `+56 9 9076 2217`,
   `hugo@transallen.cl`, `jmallendesa@transallen.cl` y
   `transportesdonalfonso@gmail.com`.
 
