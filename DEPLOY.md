@@ -58,13 +58,13 @@ servidor.
 
 - El formulario principal usa `action=""`. Si no existe un endpoint real, el
   JavaScript arma un `mailto:` con los datos y avisa al usuario.
-- `reclamaciones.html` usa `mailto:jmallendesa@transallen.cl` con el mismo
+- `reclamaciones.html` usa `mailto:jmallendes@transallen.cl` con el mismo
   respaldo por JavaScript.
 - `GA_ID` está vacío: Google Analytics no se carga. Si se configura, debe
   respetar el consentimiento de cookies.
 - Los datos de contacto visibles y del JSON-LD son:
   `+56 2 2929 6883`, `+56 9 8744 3471`, `+56 9 9076 2217`,
-  `hugo@transallen.cl`, `jmallendesa@transallen.cl` y
+  `hugo@transallen.cl`, `jmallendes@transallen.cl` y
   `transportesdonalfonso@gmail.com`.
 
 ## 5. Verificación antes de publicar
